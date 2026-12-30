@@ -38,7 +38,7 @@
 | [**mis-thesis-skills**](https://github.com/wayhong0928/mis-thesis-skills)   | Markdown, Python  | Claude Code plugin: audit skills for research questions and academic writing, built for mis-thesis-guide | 2026/09 |
 | [**md-to-slides**](https://github.com/wayhong0928/md-to-slides)             | Markdown, Marp    | Turn Markdown into slide decks using Marp                                               | 2026/04           |
 | [**AIASE2026-portfolio**](https://github.com/wayhong0928/AIASE2026-portfolio) | Python, Node.js | NCKU Generative AI Systems & Engineering coursework: RAG, agent memory, verifiable agent skills | 2026/03 ~ 2026/06 |
-| [**ColorFour**](https://github.com/wayhong0928/ColorFour)                   | Django, Vue       | Capstone project: personal outfit stylist                                               | 2024/07 ~ 2024/12 |
+| [**ColorFour**](https://wayhong0928.github.io/ColorFour-FrontEnd/index.html)| Django, Vue       | Capstone project: personal outfit stylist                                               | 2024/07 ~ 2024/12 |
 
 ### 🧭 A thesis workflow in six tools
 
